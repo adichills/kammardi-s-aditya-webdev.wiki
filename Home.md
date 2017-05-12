@@ -1,6 +1,6 @@
 # CS5610 - Summer 1 2017 Course work !!!
 This repository houses all the source code of the website built (In Progress) as part of my Web Development Course CS5610 at Northeastern University.
-Course Timeline - May 8 2017 - Jun 25 2017
+## Course Timeline - May 8 2017 - Jun 25 2017
 
 
 1. Link to website on Heroku - https://kammardi-s-aditya-webdev.herokuapp.com/
