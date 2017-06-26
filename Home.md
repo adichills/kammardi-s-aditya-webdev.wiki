@@ -4,7 +4,7 @@ This repository houses all the source code of the website built (In Progress) as
 
 
 1. Link to website on Heroku - https://kammardi-s-aditya-webdev.herokuapp.com/
-1. Link to the Project developed as part of the course - https://kammardi-s-aditya-webdev.herokuapp.com/project
+1. Link to the Project developed as part of the course - https://kammardi-s-aditya-news-hub.herokuapp.com/project/index.html#!/
 1. Link to the assignments developed as part of the course - https://kammardi-s-aditya-webdev.herokuapp.com/assignment
 
 
