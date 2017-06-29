@@ -1,4 +1,5 @@
 Types of roles supported by the News Hub website
+Note : As of now there seems to be a small bug in firefox's mobile view at login,it doesnt navigate to the intended screen , instead a browser refresh is necessary. 
 1. Normal - Privileges include - 
     * Searching a News Media from the News Media Search page and adding the news media to their dashboard
     * Viewing the latest news articles from a news media source
