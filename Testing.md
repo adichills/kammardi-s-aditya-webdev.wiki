@@ -84,8 +84,6 @@ Click on the Reported link under the manage articles section in the admins scree
 Click on the Reported link under the manage comment section in the admins screen, and the admin will be navigated to a reported comments screen and click on the delete icon against a comment ,this will delete it.
 
 
-Note : As of now there seems to be a small bug in firefox's mobile view at login,it doesnt navigate to the intended screen , instead a browser refresh is necessary. 
-
 
 
 
